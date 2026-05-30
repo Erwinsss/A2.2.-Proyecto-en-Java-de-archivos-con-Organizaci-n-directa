@@ -1,0 +1,5 @@
+24920215,David Samuel,Lopez Valencia,4,A,Ing. Informática,
+24920208,Paula,Hernandez Hernandez,4,A,Ing. Informática,
+24920214,Salma Michelle,Lpez Martnez,4,A,Ing. Informática,
+24920203,Eliezer,Franco Miguel,8,B,Ing. en Ciencia de Datos,
+24920301,Alexis Jair,Ramirez Gonzalez,11,B,Ing. en Agronomía
